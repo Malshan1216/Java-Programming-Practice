@@ -1,0 +1,78 @@
+import java.util.Scanner;
+
+public class ifswitch {
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter Student Name: ");
+        String name = input.nextLine();
+
+        System.out.print("Enter Maths Marks: ");
+        double maths = input.nextDouble();
+
+        System.out.print("Enter ICT Marks: ");
+        double ict = input.nextDouble();
+
+        System.out.print("Enter English Marks: ");
+        double english = input.nextDouble();
+
+        // Calculate Average
+        double average = (maths + ict + english) / 3;
+
+        // Calculate Grades
+        char mathsGrade = getGrade(maths);
+        char ictGrade = getGrade(ict);
+        char englishGrade = getGrade(english);
+        char overallGrade = getGrade(average);
+
+        // Display Results
+        System.out.println("\n========== STUDENT RESULT ==========");
+
+        System.out.println("Student Name : " + name);
+
+        System.out.println("------------------------------------");
+
+        System.out.printf("Maths Marks   : %.2f%n", maths);
+        System.out.println("Maths Grade   : " + mathsGrade);
+
+        System.out.println("------------------------------------");
+
+        System.out.printf("ICT Marks     : %.2f%n", ict);
+        System.out.println("ICT Grade     : " + ictGrade);
+
+        System.out.println("------------------------------------");
+
+        System.out.printf("English Marks : %.2f%n", english);
+        System.out.println("English Grade : " + englishGrade);
+
+        System.out.println("------------------------------------");
+
+        System.out.printf("Average       : %.2f%n", average);
+        System.out.println("Overall Grade : " + overallGrade);
+
+        System.out.println("====================================");
+
+        input.close();
+    }
+
+    public static char getGrade(double marks) {
+
+        if (marks >= 75) {
+            return 'A';
+        }
+        else if (marks >= 65) {
+            return 'B';
+        }
+        else if (marks >= 55) {
+            return 'C';
+        }
+        else if (marks >= 35) {
+            return 'S';
+        }
+        else {
+            return 'F';
+        }
+    }
+}
