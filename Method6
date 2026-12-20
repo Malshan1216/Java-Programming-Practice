@@ -1,0 +1,20 @@
+package ict325;
+
+public class method7 {
+	static void checknum(int num) {
+		
+		if(num%2==0) {
+			System.out.print("even");
+		}else {
+			System.out.println("odd");
+		}
+		
+	}
+	public static void main(String[] args) {
+		checknum(89);
+		checknum(7665);
+		checknum(100);
+		
+	}
+
+}
